@@ -42,6 +42,6 @@ We are seeking an skilled Software Developer ideally with experience in PHP, pyt
 * Strong passion for creativity and solving cutting edge industry problems.
 * Strong communication and interpersonal skills.
 
-**Note : Please share your Chronical resume at satinharperhr@gmail.com ** or rishib@cohetech.com
+**Note : Please share your Chronical resume at satinharperhr@gmail.com or rishib@cohetech.com
 
 
